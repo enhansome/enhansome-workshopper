@@ -114,10 +114,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-01T15:33:39Z",
-            "open_issues": 49,
+            "open_issues": 52,
             "owner": "caolan",
             "repo": "async",
-            "stars": 28120,
+            "stars": 28121,
             "topics": [
               "async",
               "callbacks",
@@ -506,8 +506,8 @@
             "id": 24617126,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-19T01:01:46Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-30T12:15:58Z",
+            "open_issues": 0,
             "owner": "workshopper",
             "repo": "javascripting",
             "stars": 2906,
@@ -1173,7 +1173,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:46:38.212Z",
+    "last_updated": "2026-12-01T11:15:40.348Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of CLI workshopper/adventure tutorials for various things. Inspired by awesome.",
@@ -1185,7 +1185,7 @@
       "open_issues": 2,
       "owner": "therebelrobot",
       "repo": "awesome-workshopper",
-      "stars": 2309,
+      "stars": 2310,
       "topics": []
     },
     "original_repository_sha": "5c19be2962ba93c2f8c10576cb3cf210219c4d44",
